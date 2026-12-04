@@ -8,7 +8,7 @@ require (
 	github.com/anthropics/anthropic-sdk-go/v2 v2.16.0
 	github.com/goccy/go-yaml v1.19.2
 	github.com/google/go-cmp v0.7.0
-	github.com/ohler55/ojg v1.28.9
+	github.com/ohler55/ojg v1.28.10
 	github.com/openai/openai-go/v3 v3.109.0
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	github.com/spf13/cobra v1.10.2
